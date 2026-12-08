@@ -21,11 +21,11 @@
 <text x="0" y="98" class="label">Most used languages in public repos</text>
 <clipPath id="bar"><rect x="0" y="112" width="800" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="0.0" y="112" width="384.6" height="8" fill="#3572A5"/>
-<rect x="384.6" y="112" width="178.5" height="8" fill="#3178c6"/>
-<rect x="563.1" y="112" width="119.5" height="8" fill="#555555"/>
-<rect x="682.6" y="112" width="55.2" height="8" fill="#b07219"/>
-<rect x="737.8" y="112" width="42.4" height="8" fill="#00ADD8"/>
+<rect x="0.0" y="112" width="384.9" height="8" fill="#3572A5"/>
+<rect x="384.9" y="112" width="178.4" height="8" fill="#3178c6"/>
+<rect x="563.3" y="112" width="119.4" height="8" fill="#555555"/>
+<rect x="682.7" y="112" width="55.1" height="8" fill="#b07219"/>
+<rect x="737.9" y="112" width="42.3" height="8" fill="#00ADD8"/>
 <rect x="780.2" y="112" width="19.8" height="8" fill="#f1e05a"/>
 </g>
 <circle cx="5" cy="144" r="5" fill="#3572A5"/>
